@@ -12,6 +12,8 @@ Biblioteca, ofertas, perfil, conquistas e personalização em um só lugar — c
 
 [**⬇ Baixar o Torus**](https://github.com/wyrdwrks/torus-releases/releases/latest) · [Todas as versões](https://github.com/wyrdwrks/torus-releases/releases) · [WyrdWrks](https://www.wyrdwrks.site/)
 
+![Preview do Torus](https://i.imgur.com/OnFoNVL.png)
+
 </div>
 
 ---
